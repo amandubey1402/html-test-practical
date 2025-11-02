@@ -1,0 +1,150 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    /* margin: auto; */
+}
+
+.inside-upper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 40px;
+    width: 80%;
+    margin: auto;
+
+}
+.upper-nav {
+    width: 100%;
+    background-color: #212934;
+}
+
+.upper-nav ul {
+    list-style: none;
+}
+
+.upper-nav ul a {
+    text-decoration: none;
+    color: #c1c4c9;
+    display: flex;
+    gap:4px;
+    font-size: 14px;
+}
+
+.upper-nav-left ul {
+    display: flex;
+    gap: 3px;
+}
+
+.upper-nav-right ul {
+    display: flex;
+    width: 100px;
+    justify-content: space-between;
+}
+
+.lower-nav{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+    align-items: center;
+    line-height: 100px;
+
+}
+.logo{
+    font-size: 3rem;
+    color: lightgreen;
+}
+.links{
+    display: flex;
+    width: 50%;
+    justify-content: space-between;
+}
+.links a{
+     color: black;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: 100;
+}
+.icons{
+    font-size: 1.2rem;
+    display: flex;
+    gap: 10px;
+}
+
+.slider{
+    width: 100%;
+    background-color: white;
+
+}
+.slider-content{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    padding:50px 10px ;
+
+}
+.slider-img{
+    width: 400px;
+    height: 400px;
+}
+.slider-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.text-data{
+    width: 50%;
+}
+.slider-head-text{
+    font-size: 2.8rem;
+    color: green;
+}
+.slider-head-text-2{
+    font-size: 2.1rem;
+}
+.hamburger{
+    display: none;
+}
+footer{
+    background-color: #212934;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+@media (max-width:746px) {
+    .upper-nav{
+        display: none;
+    }
+    .lower-nav{
+        width: 95%;
+    }
+    .slider-content{
+        flex-wrap: wrap;
+        width: 100%;
+        flex-direction: column-reverse;
+        padding: 0  ;
+    }
+    .text-data{
+        width: 100%;
+        padding: 0px 20px;
+    }
+    .links{
+        display: none;
+    }
+    .icons{
+        display: none;
+    }
+    .hamburger{
+        display: block;
+        font-size: 2.3rem;
+    }
+}
